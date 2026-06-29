@@ -1,0 +1,155 @@
+@font-face {
+    font-family: "Open Sans";
+    src: url("./fonts/OpenSans-VariableFont_wdth\,wght.ttf");
+}
+@font-face {
+    font-family: "Teko-Variable";
+    src: url(./fonts/Teko-VariableFont_wght.ttf);
+}
+body{
+    font-family: "Open Sans";
+}
+
+
+
+
+
+.header-flex {
+    display: flex;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.Navigation-Link {
+    color: white;
+    list-style: none;
+    text-decoration: none;
+}
+
+.logo-image {
+    background-color: #99823D;
+    padding-bottom: 44px;
+    padding-top: 44px;
+    padding-left: 68px;
+    padding-right: 68px;
+}
+
+.explore {
+    margin-top: 0px;
+}
+
+.explore-section {
+    position: absolute;
+    top: 68px;
+    right: 68px;
+    background-color: white;
+}
+
+.explore-flex {
+    z-index: 1;
+    background-color: white;
+    top: 136px;
+    right: 720px;
+}
+
+.explore-button1 {
+    background-color: #99823D;
+    border: none;
+    color: white;
+    padding-left: 72px;
+    padding-right: 72px;
+    padding-bottom: 24px;
+    padding-top: 24px;
+    margin-bottom: 68px;
+    margin-top: 17px;
+    margin-left: 68px;
+    ;
+}
+
+.explore-title {
+    font: teko;
+    font-weight: 400;
+    size: 67px;
+    line-height: 67px;
+    color: black;
+}
+
+.explore-button2 {
+    background-color: black;
+    border: none;
+    color: white;
+    padding-left: 72px;
+    padding-right: 72px;
+    padding-bottom: 24px;
+    padding-top: 24px;
+    margin-bottom: 68px;
+    margin-top: 17px;
+    margin-right: 68px;
+    ;
+}
+
+.explore-text {
+    font-weight: 400;
+    size: 17px;
+    line-height: 26px;
+}
+
+.container {
+    max-width: 1304px;
+    margin: 0 auto;
+}
+
+.Navigation-List {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 37px;
+}
+
+.logo-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 326px;
+    z-index: 67;
+}
+
+.p-text {
+    margin-left: 350px;
+    color: white;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.explore-container {
+    position: relative;
+}
+
+.explore {
+    background-color: black;
+}
+
+.explore-title {
+    margin: 99px;
+    margin-left: 68px;
+    margin-bottom: 32px;
+    margin-top: 86px;
+    font-family: "Teko-Variable";
+    font-weight: 400;
+    font-size: 67px;
+    line-height: 1;
+    width: 417px;
+
+}
+
+.explore-text {
+    margin-top: 32px;
+    margin-bottom: 153px;
+    margin-right: 81px;
+    margin: 68px;
+}
