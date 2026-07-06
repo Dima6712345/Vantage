@@ -2,11 +2,13 @@
     font-family: "Open Sans";
     src: url("./fonts/OpenSans-VariableFont_wdth\,wght.ttf");
 }
+
 @font-face {
     font-family: "Teko-Variable";
     src: url(./fonts/Teko-VariableFont_wght.ttf);
 }
-body{
+
+body {
     font-family: "Open Sans";
 }
 
@@ -152,4 +154,49 @@ body{
     margin-bottom: 153px;
     margin-right: 81px;
     margin: 68px;
+}
+
+.about-title {
+    font-family: "Teko-Variable";
+    font-weight: 400;
+    font-size: 53px;
+    color: black;
+}
+
+.about-text1 {
+    font-weight: 400;
+    font-family: "Open Sans";
+    font-size: 17px;
+    color: black;
+}
+
+.about-text2 {
+    font-weight: 400;
+    font-family: "Open Sans";
+    font-size: 17px;
+    color: black;
+}
+
+.stat-number {
+    font-weight: 700;
+    font-family: "Teko-Variable";
+    font-size: 59px;
+}
+
+.stat-text {
+    font-weight: 400;
+    font-family: "Open Sans";
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #99823D;
+}
+
+.about-list {
+    display: flex;
+    flex-direction: row;
+}
+
+.stat {
+    display: flex;
+    margin-left: 152px;;
 }
