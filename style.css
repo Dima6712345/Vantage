@@ -223,59 +223,93 @@ body {
     display: flex;
     flex-direction: row;
 }
-.image-description{
+
+.image-description {
     font-family: "Teko-Variable";
     font-weight: 400;
     font-size: 26px;
     color: white;
     background-color: black;
 }
-.info-title{
+
+.info-title {
     font-family: "Teko-Variable";
     font-weight: 400;
     font-size: 26px;
     color: black;
 }
-.service-info{
-      flex-wrap: wrap;
-      margin-right: 1px;
+
+.service-info {
+    flex-wrap: wrap;
+    margin-right: 1px;
 }
-.service-heading1{
+
+.service-heading1 {
     font-family: "Open Sans";
     font-size: 11px;
     color: #99823D;
     text-align: center;
 }
-.main-service-heading{
-    font-family: "Teko_variable";
-    font-weight: 700;
-    color: black;
-    text-align: center;
-}
-.service-photo{
+
+.service-photo {
     width: 68px;
     height: 68px;
 }
-.button-text{
+
+.button-text {
     font-family: "Open Sans";
     font-weight: 400;
     font-size: 12px;
     color: white;
 }
-.see-all{
+
+.see-all {
     width: 392px;
     height: 68px;
     background-color: #99823D;
     border: none;
     justify-content: center;
 }
-.sponsors{
+
+.sponsors {
     list-style: none;
     display: flex;
     flex-direction: row;
     justify-content: center;
 }
-.sponsor-image{
+
+.sponsor-image {
     margin-right: 114px;
-    
+
+}
+
+.about {
+    background-color: #EBEBEB;
+    gap: 0;
+}
+
+.main-service-heading {
+    font-family: "Teko-Variable";
+    font-weight: 700;
+    font-style: bold;
+    font-size: 53px;
+    color: black;
+margin-left: 320px;
+margin-right: 320px;
+}
+.button-text{
+    text-decoration: none;
+}
+.see-all{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 524px;
+    margin-right: 524px;
+}
+.service-list{
+    flex-wrap: wrap;
+}
+.main-info{
+    flex-wrap: wrap;
 }
