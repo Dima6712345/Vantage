@@ -22,6 +22,7 @@ body {
     display: flex;
     justify-content: space-between;
     position: relative;
+    padding: 10px 0;
 }
 
 .Navigation-Link {
@@ -294,22 +295,55 @@ body {
     font-style: bold;
     font-size: 53px;
     color: black;
-margin-left: 320px;
-margin-right: 320px;
+    margin-left: 320px;
+    margin-right: 320px;
 }
-.button-text{
+
+.button-text {
     text-decoration: none;
 }
-.see-all{
+
+.see-all {
     display: flex;
     justify-content: center;
     align-items: center;
     margin-left: 524px;
     margin-right: 524px;
 }
-.service-list{
+
+.service-list {
     flex-wrap: wrap;
 }
-.main-info{
+
+.main-info {
     flex-wrap: wrap;
+}
+
+header {
+    background: black;
+}
+
+.social-contacts {
+    padding: 20px 0;
+    margin: 0;
+    display: flex;
+    background-color: white;
+    list-style: none;
+    gap: 20px;
+}
+
+.about {
+    padding: 170px 0 275px 0;
+}
+
+.photo-gallery {
+    margin-top: -192px;
+}
+
+.about-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
